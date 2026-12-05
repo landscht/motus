@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f5f7f4"><title>Motus — Le mot mystère</title><link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MCA0MCI+PGcgZmlsbD0iIzE0NmQ1NiI+PHJlY3QgeD0iMiIgeT0iMiIgd2lkdGg9IjE2IiBoZWlnaHQ9IjE2IiByeD0iNCIvPjxyZWN0IHg9IjIiIHk9IjIyIiB3aWR0aD0iMTYiIGhlaWdodD0iMTYiIHJ4PSI0Ii8+PHJlY3QgeD0iMjIiIHk9IjIyIiB3aWR0aD0iMTYiIGhlaWdodD0iMTYiIHJ4PSI0Ii8+PC9nPjxyZWN0IHg9IjIyIiB5PSIyIiB3aWR0aD0iMTYiIGhlaWdodD0iMTYiIHJ4PSI0IiBmaWxsPSIjZWRiODQ2Ii8+PC9zdmc+Cg=="><style>:root{font-family:"DM Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;color:#20382e;background:#f5f7f4;--green:#196d52;--ink:#20382e;--line:#dce4dc;--yellow:#f6cb63}*{box-sizing:border-box}body{margin:0}button,input{font:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #188567;outline-offset:3px}main{max-width:1120px;width:calc(100% - 88px);margin:auto}.actions,.primary,h2,.heading{display:flex;align-items:center}.gridicon{background:var(--green)}.actions{gap:13px}.primary{justify-content:center;gap:8px;background:var(--green);color:white;border:0;border-radius:10px;padding:12px 17px;font-size:.94rem;font-weight:650}.primary:hover{background:#125740}.primary b{font-size:1.4rem;line-height:0;font-weight:400}.iconbtn,.close{background:white;border:1px solid var(--line);border-radius:10px;width:41px;height:41px;color:var(--ink);display:grid;place-items:center}.iconbtn span{font-size:13px;font-weight:700;border:1.7px solid;border-radius:50%;width:18px;height:18px;line-height:15px}main{padding:27px 0 34px}.banner{position:relative;isolation:isolate;overflow:hidden;background:#dceee0;border:1px solid #cee3d2;border-radius:20px;min-height:154px;display:flex;align-items:center;padding:24px 39px}.banner h1{font-size:clamp(2.4rem,4vw,3.55rem);line-height:1.06;margin:0;letter-spacing:-.065em;font-weight:780}.banner h1 span{color:#2e8864}.banner p{margin:12px 0 0;color:#446352;font-size:1rem}.art{position:absolute;z-index:-1;right:0;top:0;width:39%;height:100%;background-image:linear-gradient(90deg,#dceee0 1%,transparent 34%),linear-gradient(#c9e0cf 1px,transparent 1px),linear-gradient(90deg,#c9e0cf 1px,transparent 1px);background-size:auto,27px 27px,27px 27px}.arttile{position:absolute;display:grid;place-items:center;font-family:"Archivo Black",Arial,sans-serif;font-style:normal;font-weight:900;font-size:3.3rem;letter-spacing:-.08em;width:72px;height:72px;border:1px solid #0001;border-radius:13px;box-shadow:0 5px 0 var(--edge),0 9px 10px #274f3520;line-height:1}.tm{right:57%;top:30%;transform:rotate(-13deg);background:#27845e;color:white;--edge:#1a6246}.to{right:37%;top:15%;transform:rotate(9deg);background:#f8cb60;color:#523f1d;--edge:#c99e42}.tt{right:17%;top:37%;transform:rotate(15deg);background:#fafcf2;color:#306346;--edge:#acbfa9}.spark{position:absolute;color:#518367;font-size:24px}.s1{right:80%;top:18%}.s2{right:9%;bottom:16%;font-size:19px}.trail{position:absolute;width:135px;height:82px;border:2px dashed #7ca288;transform:rotate(-24deg);border-radius:50%;top:58%;right:63%;clip-path:inset(0 0 28% 22%)}.layout{margin-top:22px;display:grid;grid-template-columns:minmax(0,2.18fr) minmax(255px,1fr);gap:22px;align-items:start}.card{background:white;border:1px solid var(--line);border-radius:17px;box-shadow:0 2px 3px #20382e03}.play{padding:22px 26px 23px}.heading{flex-wrap:wrap;justify-content:space-between;gap:10px}.banner .actions{margin-top:16px;flex-wrap:wrap;gap:8px}h2{font-size:1.13rem;line-height:1.4;letter-spacing:-.04em;margin:0;font-weight:720;gap:10px}h2 svg{width:21px;height:21px;stroke:#40755b;stroke-width:1.8;fill:none;stroke-linecap:round;stroke-linejoin:round}.gridicon{width:7px;height:7px;box-shadow:9px 0 var(--green),0 9px var(--green),9px 9px var(--green);border-radius:1.3px;margin:0 10px 9px 1px}.length{border-radius:7px;background:#eff4ef;color:#536456;padding:5px 10px;font-size:.81rem;font-weight:600}#board{--n:5;display:grid;gap:6px;max-width:min(100%,calc(var(--n) * 55px + (var(--n) - 1) * 6px));margin:21px auto 0}.row{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:6px}.tile{display:grid;place-items:center;aspect-ratio:1;border:1.5px solid #dfe6df;border-radius:9px;background:#f9faf8;color:#284e3b;font-size:clamp(1rem,2.3vw,1.65rem);font-weight:750}.tile:empty:after{content:'';height:4px;width:4px;background:#c4cfc5;border-radius:50%}.active .tile{background:#fff;border-color:#accab4}.active .tile:first-child{background:#e5f1e7;border-color:#7fad8d}.tile.cursor{box-shadow:inset 0 0 0 1px #74a583}.exact{background:#27805a!important;color:white!important;border-color:#27805a!important}.present{background:var(--yellow)!important;color:#493b1e!important;border-color:var(--yellow)!important}.absent{background:#dce2dd!important;color:#4b584e!important;border-color:#dce2dd!important}#notice{min-height:22px;text-align:center;font-size:.85rem;color:#954725}aside{display:grid;gap:17px}.progress,.legend{padding:23px}.count{margin:24px 0 12px;display:flex;justify-content:space-between;align-items:center;color:#5a685f;font-size:.94rem}.count strong{font-variant-numeric:tabular-nums;color:#28583e}.bars{display:flex;gap:5px}.bars i{height:7px;border-radius:3px;background:#e6eae4;flex:1}.bars .on{background:#3a8b61}.legend h2{margin-bottom:20px}.legend>div{display:flex;align-items:center;gap:12px;font-size:.94rem;color:#435348;margin-top:12px}.example{width:32px;height:32px;border-radius:7px;display:grid;place-items:center;font-weight:700;font-style:normal}dialog{border:1px solid var(--line);border-radius:18px;color:var(--ink);width:min(420px,calc(100% - 32px));padding:25px;box-shadow:0 20px 70px #112c2722}dialog::backdrop{background:#152c2480}.dlghead{display:flex;align-items:center;justify-content:space-between;margin-bottom:20px}.dlghead h2{font-size:1.5rem}.close{height:32px;width:32px;font-size:22px}label{display:block;font-weight:650;margin:17px 0 8px}input{width:100%;padding:11px 12px;border:1px solid #b7c8bb;border-radius:8px;background:#fff;color:var(--ink)}.secretwrap{position:relative}.secretwrap input{padding-right:77px}.secretwrap button{position:absolute;right:5px;top:4px;bottom:4px;border:0;background:#eff4ef;color:var(--green);border-radius:6px;font-size:.82rem}small{display:block;color:#637368;margin:7px 0}.start{width:100%;margin-top:20px}.formerror{color:#984321;font-size:.9rem}dialog p{line-height:1.5}#finish{margin:auto;text-align:center}#finish button{margin:10px auto 0}[hidden]{display:none!important}
+@media(min-width:1350px){main{padding-top:35px}.banner{min-height:171px}.layout{margin-top:25px}.play{padding:25px 30px}}
+@media(max-width:850px){main{width:calc(100% - 40px)}.layout{gap:15px;grid-template-columns:minmax(0,1.75fr) minmax(210px,1fr)}.play,.progress,.legend{padding:17px}.art{width:44%}.arttile{width:59px;height:59px;font-size:2.7rem}}
+@media(max-width:670px){main{width:calc(100% - 28px)}.actions{gap:7px}.primary{font-size:.875rem;padding:10px 12px}.iconbtn{width:35px;height:35px}.layout{grid-template-columns:1fr;margin-top:13px}.banner{min-height:116px;padding:20px;border-radius:15px}.banner h1{font-size:clamp(1.7rem,6.6vw,2.5rem)}.banner p{font-size:.875rem;max-width:220px;margin-top:8px}.art{width:32%;background-size:auto,17px 17px,17px 17px}.arttile{width:35px;height:35px;font-size:1.55rem;border-radius:8px}.tm{right:62%;top:35%}.to{right:36%;top:21%}.tt{right:10%;top:44%}.s1,.trail{display:none}.s2{font-size:13px}.play{padding:16px 12px}main{padding-top:15px}.heading{padding:0 3px}#board{max-width:min(100%,calc(var(--n) * 46px + (var(--n) - 1) * 5px));gap:5px;margin-top:17px}.row{gap:5px}.tile{border-radius:7px;font-size:clamp(.95rem,5vw,1.4rem)}aside{grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}.count{margin-top:15px}.legend h2{margin-bottom:12px}#board.long .row{gap:2px}#board.long .tile{font-size:clamp(.75rem,3.3vw,1.1rem);border-radius:4px}.banner>div:first-child{max-width:70%}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}#finish{padding-top:12px}
+#guessform{position:relative}#guess{position:absolute;top:0;left:50%;width:1px;height:1px;padding:0;border:0;opacity:0;font-size:16px}#guess:focus-visible~#board .active{outline:2px solid #74a583;outline-offset:3px;border-radius:8px}.row.active{cursor:text}</style></head>
+<body>
+<main><section class="banner"><div><h1>Le mot mystère<span>.</span></h1><p id="subtitle"></p><div class="actions"><button id="help" class="iconbtn" aria-label="Règles du jeu"><span>?</span></button><button id="new" class="primary"><b aria-hidden="true">+</b> Nouvelle partie</button></div></div><div class="art" aria-hidden="true"><div class="trail"></div><span class="spark s1">✦</span><span class="spark s2">✦</span><i class="arttile tm">M</i><i class="arttile to">O</i><i class="arttile tt">T</i></div></section>
+<div class="layout"><section class="card play"><div class="heading"><h2><span class="gridicon" aria-hidden="true"></span>Grille de jeu</h2><span class="length" id="length"></span></div><form id="guessform"><input id="guess" type="text" aria-label="Lettres après la première lettre donnée" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" enterkeyhint="done"><div id="board" aria-label="Grille des essais"></div></form><div id="notice" role="status"></div><div id="finish" hidden><strong id="result"></strong><button class="primary" id="again">Nouvelle partie</button></div></section>
+<aside><section class="card progress"><h2><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20v-5m6 5V9m6 11V4"/></svg>Progression</h2><div class="count"><span id="trylabel">Essai en cours</span><strong id="count"></strong></div><div class="bars" id="bars"></div></section>
+<section class="card legend"><h2><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5c2.8-1 6-.6 9 1.4 3-2 6.2-2.4 9-1.4v13c-3.1-.9-6.1-.5-9 1.5-2.9-2-5.9-2.4-9-1.5zM12 7v13"/></svg>Code couleur</h2><div><i class="example exact">A</i><span>Lettre bien placée</span></div><div><i class="example present">B</i><span>Lettre mal placée</span></div><div><i class="example absent">C</i><span>Lettre absente</span></div></section></aside></div></main>
+<dialog id="setup"><form id="settings"><div class="dlghead"><h2>Nouvelle partie</h2><button class="close" type="button" aria-label="Fermer">×</button></div><label for="secret">Mot à faire deviner</label><div class="secretwrap"><input id="secret" type="password" placeholder="Votre mot secret" autocomplete="off" spellcheck="false" required aria-describedby="hint"><button type="button" id="reveal">Afficher</button></div><small id="hint">De 2 à 12 lettres, sans espace.</small><label for="attempts">Nombre d’essais</label><input id="attempts" type="number" min="1" max="12" value="6" required><p class="formerror" id="formerror" role="status"></p><button class="primary start">Commencer la partie</button></form></dialog>
+<dialog id="rules"><div class="dlghead"><h2>Règles du jeu</h2><button class="close" type="button" aria-label="Fermer">×</button></div><p>Devinez le mot en vous aidant de sa première lettre. Touchez la ligne en cours ou tapez directement les lettres manquantes, puis validez avec Entrée.</p><p>Le vert indique une lettre bien placée, le jaune une lettre présente ailleurs et le gris une lettre absente ou déjà comptée. Les accents sont ignorés.</p><p>Pour jouer à deux, choisissez « Nouvelle partie », saisissez un mot secret et passez l’écran à l’autre joueur.</p><button class="primary start close">Compris</button></dialog>
+<script>"use strict";
+const $ = id => document.getElementById(id);
+const words = ["PLAGE","FLEUR","BRUME","LIVRE","NUAGE","PIANO","PERLE","SABLE","RASER","HERBE","VAGUE","ROCHE"];
+const names = {absent:"absente",present:"mal placée",exact:"bien placée"};
+const normalize = s => s.trim().toUpperCase().replaceAll("Œ","OE").replaceAll("Æ","AE").normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+function score(secret,guess){
+  const marks = Array(secret.length).fill("absent"), remaining = {};
+  [...secret].forEach((letter,i)=>{
+    if(letter===guess[i]) marks[i]="exact";
+    else remaining[letter]=(remaining[letter]||0)+1;
+  });
+  [...guess].forEach((letter,i)=>{
+    if(marks[i]==="absent" && remaining[letter]>0){
+      marks[i]="present";
+      remaining[letter]--;
+    }
+  });
+  return marks;
+}
+function fresh(secret,limit){return {secret,limit,guesses:[],draft:secret[0]};}
+function restore(){
+  try{
+    const g=JSON.parse(sessionStorage.getItem("motus-v1"));
+    if(g && /^[A-Z]{2,12}$/.test(g.secret) && Number.isInteger(g.limit) && g.limit>=1 && g.limit<=12 &&
+      Array.isArray(g.guesses) && g.guesses.length<=g.limit && g.guesses.every(w=>typeof w==="string" && /^[A-Z]+$/.test(w) && w.length===g.secret.length && w[0]===g.secret[0]) &&
+      typeof g.draft==="string" && g.draft.startsWith(g.secret[0]) && /^[A-Z]+$/.test(g.draft) && g.draft.length<=g.secret.length) return g;
+  }catch{}
+  return fresh(words[Math.floor(Math.random()*words.length)],6);
+}
+let game=restore();
+function save(){try{sessionStorage.setItem("motus-v1",JSON.stringify(game));}catch{}}
+function won(){return game.guesses.includes(game.secret);}
+function ended(){return won() || game.guesses.length>=game.limit;}
+function draw(){
+  const {secret,limit,guesses,draft}=game;
+  const done=ended(), board=$("board");
+  board.style.setProperty("--n",secret.length);
+  board.classList.toggle("long",secret.length>8);
+  board.replaceChildren();
+  $("subtitle").textContent="Trouvez le mot en "+limit+" essai"+(limit>1?"s":"")+".";
+  $("length").textContent=secret.length+" lettres";
+  for(let i=0;i<limit;i++){
+    const active=i===guesses.length&&!done, row=document.createElement("div");
+    row.className="row"+(active?" active":"");
+    const word=guesses[i]||(active?draft:"");
+    const marks=guesses[i]?score(secret,word):[];
+    row.setAttribute("role","group");
+    row.setAttribute("aria-label","Essai "+(i+1));
+    for(let j=0;j<secret.length;j++){
+      const tile=document.createElement("span"), mark=marks[j], letter=word[j]||"";
+      tile.className="tile"+(mark?" "+mark:"")+(active && j===draft.length?" cursor":"");
+      tile.textContent=letter;
+      if(mark){
+        tile.setAttribute("aria-label",letter+" "+names[mark]);
+      }
+      row.append(tile);
+    }
+    board.append(row);
+  }
+  const current=Math.min(guesses.length+(done?0:1),limit);
+  $("trylabel").textContent=done?"Essais joués":"Essai en cours";
+  $("count").textContent=current+" / "+limit;
+  $("bars").replaceChildren(...Array.from({length:limit},(_,i)=>{const b=document.createElement("i");if(i<current)b.className="on";return b;}));
+  const input=$("guess");
+  input.disabled=done;
+  if(input.value!==draft.slice(1))input.value=draft.slice(1);
+  $("finish").hidden=!done;
+  if(done)$("result").textContent=won()?"Bravo, vous avez trouvé "+secret+" !":"Le mot était "+secret+".";
+  save();
+}
+function play(key){
+  if(ended()||document.querySelector("dialog[open]"))return;
+  $("notice").textContent="";
+  if(key==="<")game.draft=game.draft.slice(0,Math.max(1,game.draft.length-1));
+  else if(key===">"){
+    if(game.draft.length!==game.secret.length){$("notice").textContent="Complétez le mot avant de valider.";return;}
+    game.guesses.push(game.draft);
+    const feedback=score(game.secret,game.draft);
+    game.draft=game.secret[0];
+    $("notice").textContent=ended()?"":feedback.filter(m=>m==="exact").length+" bien placée(s) · "+feedback.filter(m=>m==="present").length+" mal placée(s)";
+  }else if(/^[A-Z]$/.test(key)&&game.draft.length<game.secret.length)game.draft+=key;
+  draw();
+  if(ended()){$("notice").textContent=$("result").textContent;$("notice").classList.add("sr");$("again").focus({preventScroll:true});}
+}
+$("board").onclick=event=>{
+  if(!ended() && event.target.closest(".row.active"))$("guess").focus({preventScroll:true});
+};
+function readGuess(){
+  if(ended())return;
+  const suffix=normalize($("guess").value).replace(/[^A-Z]/g,"").slice(0,game.secret.length-1);
+  game.draft=game.secret[0]+suffix;
+  $("notice").textContent="";
+  draw();
+}
+$("guess").oninput=event=>{if(!event.isComposing)readGuess();};
+$("guess").oncompositionend=readGuess;
+$("guessform").onsubmit=event=>{event.preventDefault();play(">");};
+document.addEventListener("keydown",event=>{
+  if(ended()||event.ctrlKey||event.metaKey||event.altKey||document.querySelector("dialog[open]"))return;
+  if(event.target===$("guess") || event.isComposing)return;
+  if(event.key==="Enter"&&document.activeElement?.tagName==="BUTTON")return;
+  const key=event.key==="Backspace"?"<":event.key==="Enter"?">":normalize(event.key);
+  if(["<",">"].includes(key)||/^[A-Z]$/.test(key)){event.preventDefault();play(key);}
+});
+function setup(){
+  $("settings").reset();$("formerror").textContent="";$("secret").type="password";$("reveal").textContent="Afficher";
+  $("setup").showModal();$("secret").focus();
+}
+$("new").onclick=setup;$("again").onclick=setup;
+$("help").onclick=()=>$("rules").showModal();
+document.querySelectorAll(".close").forEach(button=>button.onclick=()=>button.closest("dialog").close());
+$("reveal").onclick=()=>{const show=$("secret").type==="password";$("secret").type=show?"text":"password";$("reveal").textContent=show?"Masquer":"Afficher";};
+$("settings").onsubmit=event=>{
+  event.preventDefault();
+  const secret=normalize($("secret").value), limit=$("attempts").valueAsNumber;
+  if(!/^[A-Z]{2,12}$/.test(secret)){$("formerror").textContent="Saisissez un mot de 2 à 12 lettres, sans espace ni tiret.";$("secret").focus();return;}
+  if(!Number.isInteger(limit)||limit<1||limit>12)return;
+  game=fresh(secret,limit);$("secret").value="";$("setup").close();$("new").blur();$("notice").classList.remove("sr");$("notice").textContent="";draw();
+};
+draw();
+</script></body></html>
